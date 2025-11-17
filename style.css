@@ -1,0 +1,180 @@
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+}
+
+.section {
+  margin: 16px 0 24px;
+}
+
+/* images */
+.media {
+  margin: 12px 0;
+}
+
+.media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+/* header + nav */
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.site-title {
+  margin: 0;
+  padding: 16px 16px 0;
+  font-size: 22px;
+}
+
+.nav {
+  margin: 0;
+  padding: 12px 16px 16px;
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  background: #560467
+}
+
+.nav a {
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: #fafafa;
+}
+
+.nav a[aria-current="page"] {
+  background: #dbdde0;
+  font-weight: bold;
+}
+
+/* footer */
+.site-footer {
+  padding: 16px;
+  text-align: center;
+  color: #666;
+}
+
+/* forms */
+label {
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.form,
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+button,
+.btn {
+  background: #164a7a;
+  color: #fff;
+  border: 1px solid #123c62;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover,
+button:hover {
+  background: #123c62;
+}
+
+.btn.btn-secondary {
+  background: #fff;
+  color: #164a7a;
+  border-color: #ddd;
+}
+
+.btn.btn-secondary:hover {
+  background: #f3f3f3;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.card{
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #fff;
+  padding: 8px 10px;
+  border: 2px solid #123c62;
+  border-radius: 6px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  z-index: 10;
+}
+
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #cc2a2a;
+}
+
+.small {
+  font-size: 12px;
+  color: #555;
+}
+
+.success {
+  color: #1a7f37;
+}
+
+.error {
+  color: #cc2a2a;
+}
